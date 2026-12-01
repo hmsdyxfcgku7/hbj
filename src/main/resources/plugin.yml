@@ -1,0 +1,15 @@
+name: TenPagesBackpack
+version: '1.0.0'
+main: com.tenpages.backpack.TenPagesBackpack
+api-version: '26.3'
+description: Personal backpack with 10 pages of double-chest storage.
+commands:
+  backpack:
+    description: Open your backpack
+    usage: /<command> [page]
+    aliases: [bp, backpacks]
+    permission: tenpages.use
+permissions:
+  tenpages.use:
+    description: Use /backpack
+    default: true

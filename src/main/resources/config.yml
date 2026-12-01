@@ -1,0 +1,10 @@
+# How many pages each player's backpack has (1-100).
+# Lowering this later never deletes items stored on higher pages.
+pages: 10
+
+# Inventory title. Supports & colour codes. {page} and {pages} are replaced.
+title: "&8Backpack &7(Page {page}/{pages})"
+
+# false: /backpack always works, and the craftable item is just a shortcut.
+# true:  /backpack only works while you carry a backpack item.
+require-item-for-command: false
